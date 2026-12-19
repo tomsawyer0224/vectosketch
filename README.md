@@ -42,4 +42,4 @@
 ## 🔒 Privacy & File Format / Bảo mật & Định dạng tệp
 
 * **100% Offline & Private:** Runs completely locally on your computer with zero telemetry or cloud data collection. *(Chạy độc lập trên máy cá nhân, không thu thập dữ liệu người dùng).*
-* **Project File Format:** `.skt` (backward compatible with `.msk`).
+* **Project File Format:** `.skt`.
